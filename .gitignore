@@ -1,0 +1,5 @@
+# Compiled class files
+bin/
+
+# Application logs
+server_logs.txt
